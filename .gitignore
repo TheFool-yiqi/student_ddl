@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+.vite/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Logs & coverage
+*.log
+coverage/
+
+# Spec Kit / local
+.specify/cache/
+
+# Cursor (keep rules/skills; ignore local agent state if added later)
+.cursor/.agent/
+.cursor/projects/
