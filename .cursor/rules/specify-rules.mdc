@@ -4,5 +4,11 @@ alwaysApply: true
 
 <!-- SPECKIT START -->
 For additional context about technologies to be used, project structure,
-shell commands, and other important information, read the current plan
+shell commands, and other important information, read:
+- Plan: `specs/001-student-ddl-mvp/plan.md`
+- Spec: `specs/001-student-ddl-mvp/spec.md`
+- Tasks: `specs/001-student-ddl-mvp/tasks.md`
+- Decisions: `.specify/memory/product-decisions.md`
+- Stack: Vite, React, TypeScript, Tailwind, date-fns, Vitest
+- Commands: `npm install`, `npm run dev`, `npm run test`, `npm run build`
 <!-- SPECKIT END -->
